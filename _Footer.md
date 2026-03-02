@@ -6,7 +6,7 @@
 
 ---
 
-<img src="https://github.com/OlliesGitHubWorld/Axentra/blob/master/Resources/Axentra%20text.png" width="50"/>
+<img src="https://github.com/OlliesGitHubWorld/Axentra/blob/master/Resources/Axentra%20text.png" width="70"/>
 
 **Axentra** • Made with ❤️ by [OlliesWorld](https://github.com/OlliesGitHubWorld)
 
