@@ -9,7 +9,7 @@
 # Axentra
 **A powerful, lightweight Minecraft server management plugin.**
 
-**[⬇️ Download](https://github.com/OlliesGitHubWorld/Axentra/releases/latest)** • **[🐛 Report Bug](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=bug_report.md)** • **[✨ Request Feature](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=feature_request.md)**
+**[⬇️ Download](https://github.com/OlliesGitHubWorld/Axentra/releases/latest)** • **[🐛 Report Bug](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=bug-report.md)** • **[✨ Request Feature](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=feature_request.md)**
 
 </div>
 
