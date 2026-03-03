@@ -58,11 +58,3 @@
 
 **Q: My question is not listed here!**
 > Open a [Support Issue](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=question.md) and we will help you out!
-
----
-
-<div align="center">
-
----
-
-**[📋 Issues](https://github.com/OlliesGitHubWorld/Axentra/issues)** • **[🐛 Bug Report](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=bug_report.md)** • **[✨ Feature Request](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=feature_request.md)** • **[❓ Support](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=question.md)**
