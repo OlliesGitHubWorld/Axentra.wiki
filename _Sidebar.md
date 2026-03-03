@@ -23,9 +23,9 @@
 **🔗 Support**
 
 ❓ [FAQ](FAQ)
-🐛 [Report a Bug](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=bug_report.md)
+🐛 [Report a Bug](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=bug-report.md)
 ✨ [Request a Feature](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=feature_request.md)
-💬 [Ask a Question](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=question.md)
+💬 [Ask a Question](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=question---support.md)
 
 ---
 
