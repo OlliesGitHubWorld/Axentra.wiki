@@ -1,6 +1,6 @@
-<div align="center">
-
 **AXENTRA**
+
+![Version](https://img.shields.io/badge/1.0.0--beta-blue?style=flat-square)
 
 </div>
 
