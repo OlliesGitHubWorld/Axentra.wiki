@@ -20,7 +20,7 @@ Clears a player's inventory.
 **Examples:**
 ```
 /clear
-/clear OlliesOtherWorld
+/clear OlliesWorldYT
 ```
 
 ---
