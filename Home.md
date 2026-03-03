@@ -1,30 +1,61 @@
 <div align="center">
 
-<img src="https://media.discordapp.net/attachments/985270769993003008/1129142115197259816/logo.png?width=810&height=223" alt="FlexiCraft logo" height="200px"></img>
+![Version](https://img.shields.io/badge/version-1.0.0--beta-blue?style=flat-square)
+![Minecraft](https://img.shields.io/badge/minecraft-1.20.4-green?style=flat-square)
+![Java](https://img.shields.io/badge/java-21-orange?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-purple?style=flat-square)
+![Status](https://img.shields.io/badge/status-beta-yellow?style=flat-square)
 
-# Welcome to the FlexiCraft Wiki
+# Axentra
+**A powerful, lightweight Minecraft server management plugin.**
 
-**Learn how to use the FlexiCraft plugin!**
-
-<br /><br />
-
-### About & Download
-
-Check the
-[SpigotMC resource page](https://www.spigotmc.org/resources/flexicraft.111090/)
-instead.
-
-<br /><br />
-
-### Wiki doesn't answer your question?
-
-Feel free to join the
-[FlexiCraft support Discord](https://discord.gg/gNXCTSq33U),
-there is a Channel to ask further questions
-which aren't answered here.
-
-<br /><br /><br /><br />
-
-Thanks to [@Daneric](https://github.com/DanericNetwork) and [@Timmyy](https://github.com/timjans01) for helping with the plugin
+**[⬇️ Download](https://github.com/OlliesGitHubWorld/Axentra/releases/latest)** • **[🐛 Report Bug](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=bug_report.md)** • **[✨ Request Feature](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=feature_request.md)**
 
 </div>
+
+---
+
+## 👋 Welcome
+
+Axentra is a Minecraft Bukkit/Spigot plugin that adds custom join/leave messages, inventory management, and powerful server administration commands — all fully configurable through simple YAML files.
+
+---
+
+## ✨ Features
+
+- 🎉 **Custom Join & Leave Messages** — Fully customizable with color codes and placeholders
+- 🌟 **First Join Detection** — Special message for first time players
+- 🔨 **Staff Commands** — Kick, ban, unban and more with full reason support
+- 🛠️ **Utility Commands** — Clear inventory, repair items on the fly
+- 📢 **Announcements** — Announce kicks and bans to the whole server
+- 🔗 **Ban Appeal Link** — Show a Discord or website link on the ban screen
+- 🗃️ **SQLite Database** — Persistent ban storage, no external database needed
+- 📝 **Fully Configurable** — Every message and setting is editable in YAML
+- 🔄 **Live Reload** — Reload config and messages without restarting the server
+- 🔔 **Update Notifications** — Automatically notifies admins of new updates on join
+
+---
+
+## 📖 Wiki Pages
+
+| Page | Description |
+|---|---|
+| [🚀 Installation](Installation) | How to install Axentra |
+| [🎮 Commands](Commands) | All commands and their usage |
+| [🔒 Permissions](Permissions) | All permissions and their defaults |
+| [❓ FAQ](FAQ) | Frequently asked questions |
+| [💎 Credits](Credits) | Credits and acknowledgements |
+
+---
+
+## 🛠️ Requirements
+
+- Minecraft server running **Spigot** or **Paper**
+- API version **1.13** or higher
+- **Java 21** or higher
+
+---
+
+## 📦 Dependencies
+
+Axentra has **no external dependencies**! SQLite is bundled inside the jar automatically.
