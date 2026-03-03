@@ -57,4 +57,4 @@
 > Make sure the `plugins/Axentra/` folder exists and the server has write permissions to it.
 
 **Q: My question is not listed here!**
-> Open a [Support Issue](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=question.md) and we will help you out!
+> Open a [Support Issue](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=question---support.md) and we will help you out!
