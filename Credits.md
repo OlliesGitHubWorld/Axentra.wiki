@@ -36,8 +36,6 @@
 ---
 
 ## 🙏 Special Thanks
-
-- **Timjans01** for helping with bug fixes and code contributions
 - The **Spigot** and **Paper** communities for their amazing documentation
 - Everyone who has tested Axentra and reported bugs
 - Everyone who has suggested features and improvements
