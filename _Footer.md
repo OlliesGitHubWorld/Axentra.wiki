@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**[📋 Issues](https://github.com/OlliesGitHubWorld/Axentra/issues)** • **[🐛 Bug Report](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=bug_report.md)** • **[✨ Feature Request](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=feature_request.md)** • **[❓ Support](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=question.md)**
+**[📋 Issues](https://github.com/OlliesGitHubWorld/Axentra/issues)** • **[🐛 Bug Report](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=bug-report.md)** • **[✨ Feature Request](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=feature_request.md)** • **[❓ Support](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=question---support.md)**
 
 ---
 
