@@ -13,12 +13,6 @@
 | **GitHub** | [OlliesGitHubWorld](https://github.com/OlliesGitHubWorld) |
 | **Role** | Creator & Lead Developer |
 
-| | |
-|---|---|
-| **Name** | Timjans01 |
-| **GitHub** | [Timjans01](https://github.com/Timjans01) |
-| **Role** | Bug Fixes & Code Contributions |
-
 ---
 
 ## 🛠️ Built With
