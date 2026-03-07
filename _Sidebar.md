@@ -1,6 +1,6 @@
 **AXENTRA**
 
-![Version](https://img.shields.io/badge/1.0.0--blue?style=flat-square)
+![Version](https://img.shields.io/badge/1.0.0---blue?style=flat-square)
 
 </div>
 
