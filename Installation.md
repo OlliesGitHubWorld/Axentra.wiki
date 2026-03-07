@@ -13,7 +13,7 @@ Before installing Axentra make sure your server meets these requirements:
 | Requirement | Minimum |
 |---|---|
 | Server Software | Spigot or Paper |
-| Minecraft Version | 1.13 or higher |
+| Minecraft Version | 1.21 or higher |
 | Java Version | Java 21 or higher |
 
 ---
@@ -62,7 +62,7 @@ Once the server has started you should see this in your console:
 [Axentra]   ================================  
 [Axentra]        A  X  E  N  T  R  A         
 [Axentra]   ================================  
-[Axentra]   Version: 1.0.0-beta
+[Axentra]   Version: 1.0.0
 [Axentra]   Author:  OlliesWorld
 [Axentra]   Status:  Successfully started!
 ```
