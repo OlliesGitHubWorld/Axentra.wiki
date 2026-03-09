@@ -12,7 +12,7 @@
 > Use `axentra-x.x.x.jar`. The `original-axentra-x.x.x.jar` is a backup created by the build process and does not include SQLite.
 
 **Q: The plugin is not loading, what do I do?**
-> Make sure you are running Spigot or Paper on Minecraft 1.13 or higher with Java 21 or higher. Check your console for any error messages.
+> Make sure you are running Spigot or Paper on Minecraft 1.21 or higher with Java 21 or higher. Check your console for any error messages.
 
 ---
 
@@ -33,6 +33,9 @@
 **Q: How do I set a ban appeal link?**
 > Set `ban-appeal-link` in `config.yml` to your Discord or website link. Set it to `""` to hide it.
 
+**Q: How do I set up automatic punishments for warnings?**
+> Edit the `warn-punishments` section in `config.yml`. Each entry is a warn count mapped to an action (`kick`, `mute`, `tempban`, or `ban`). See the [Installation](Installation#warn-punishments) page for a full example.
+
 ---
 
 ## Commands
@@ -42,6 +45,15 @@
 
 **Q: I accidentally unbanned the wrong player, what do I do?**
 > Just run `/ban <player>` again to re-ban them.
+
+**Q: Can I warn offline players?**
+> No, `/warn` requires the player to be online so their UUID can be recorded correctly.
+
+**Q: How do I view a player's warnings?**
+> Use `/warns <player>` to see all their active warnings with the reason, issuer and date.
+
+**Q: A muted player left and rejoined, are they still muted?**
+> Yes, mutes are stored in the database and persist across reconnects and server restarts.
 
 **Q: The `/axentra upgrade` command says an update is available but doesn't update automatically.**
 > The upgrade command only checks for updates, it does not download them automatically. Download the latest version from the [Releases](https://github.com/OlliesGitHubWorld/Axentra/releases/latest) page manually.
@@ -57,4 +69,4 @@
 > Make sure the `plugins/Axentra/` folder exists and the server has write permissions to it.
 
 **Q: My question is not listed here!**
-> Open a [Support Issue](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=question---support.md) and we will help you out!
+> Open a [Support Issue](https://github.com/OlliesGitHubWorld/Axentra/issues/new?template=question---support.md.md) and we will help you out!
