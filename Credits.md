@@ -5,7 +5,8 @@
 </div>
 
 ---
-## 👨‍💻 Developers
+
+## 👨‍💻 Developer
 
 | | |
 |---|---|
@@ -19,7 +20,7 @@
 
 | Technology | Version | Purpose |
 |---|---|---|
-| [Spigot API](https://www.spigotmc.org/) | 1.20.4 | Minecraft plugin framework |
+| [Spigot API](https://www.spigotmc.org/) | 1.21 | Minecraft plugin framework |
 | [SQLite JDBC](https://github.com/xerial/sqlite-jdbc) | 3.45.1.0 | Local database storage |
 | [Maven](https://maven.apache.org/) | 3.x | Build tool |
 | [Java](https://www.java.com/) | 21 | Programming language |
@@ -30,12 +31,13 @@
 
 | Library | License | Use |
 |---|---|---|
-| [sqlite-jdbc](https://github.com/xerial/sqlite-jdbc) | Apache 2.0 | Ban database storage |
+| [sqlite-jdbc](https://github.com/xerial/sqlite-jdbc) | Apache 2.0 | Ban, mute and warn database storage |
 | [maven-shade-plugin](https://maven.apache.org/plugins/maven-shade-plugin/) | Apache 2.0 | Bundling dependencies |
 
 ---
 
 ## 🙏 Special Thanks
+
 - The **Spigot** and **Paper** communities for their amazing documentation
 - Everyone who has tested Axentra and reported bugs
 - Everyone who has suggested features and improvements
