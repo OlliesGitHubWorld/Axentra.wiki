@@ -10,7 +10,7 @@
 
 **Axentra** • Made with ❤️ by [OlliesWorld](https://github.com/OlliesGitHubWorld)
 
-![Version](https://img.shields.io/badge/version-1.2.0-blue?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.3.0-blue?style=flat-square)
 ![Minecraft](https://img.shields.io/badge/minecraft-1.21.11-green?style=flat-square)
 ![Java](https://img.shields.io/badge/java-21-orange?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-purple?style=flat-square)
