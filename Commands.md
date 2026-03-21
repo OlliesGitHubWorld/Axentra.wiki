@@ -100,14 +100,13 @@ Clears a player's inventory.
 | | |
 |---|---|
 | **Usage** | `/clear [player]` |
-| **Aliases** | `/c` |
 | **Permission** | `Axentra.clear` |
 | **Permission (others)** | `Axentra.clear.others` |
 
 **Examples:**
 ```
 /clear
-/clear OlliesOtherWorld
+/clear OlliesWorldYT
 ```
 
 ---
@@ -118,7 +117,6 @@ Repairs the durability of the item in your main hand.
 | | |
 |---|---|
 | **Usage** | `/repair` |
-| **Aliases** | `/r` |
 | **Permission** | `Axentra.repair` |
 
 > **Note:** The item must be damaged and you must be holding an item.
@@ -137,7 +135,7 @@ Toggles flight mode for yourself or another player.
 **Examples:**
 ```
 /fly
-/fly OlliesOtherWorld
+/fly OlliesWorldYT
 ```
 
 ---
@@ -154,7 +152,7 @@ Fully restores a player's health.
 **Examples:**
 ```
 /heal
-/heal OlliesOtherWorld
+/heal OlliesWorldYT
 ```
 
 ---
@@ -171,7 +169,7 @@ Fully restores a player's hunger.
 **Examples:**
 ```
 /feed
-/feed OlliesOtherWorld
+/feed OlliesWorldYT
 ```
 
 ---
@@ -200,7 +198,7 @@ Displays your current ping or another player's ping in milliseconds.
 **Examples:**
 ```
 /ping
-/ping OlliesOtherWorld
+/ping OlliesWorldYT
 ```
 
 ---
@@ -212,6 +210,87 @@ Instantly kills yourself.
 |---|---|
 | **Usage** | `/suicide` |
 | **Permission** | `Axentra.suicide` |
+
+---
+
+### /god
+Toggles invincibility for yourself or another player.
+
+| | |
+|---|---|
+| **Usage** | `/god [player]` |
+| **Permission** | `Axentra.god` |
+| **Permission (others)** | `Axentra.god.others` |
+
+**Examples:**
+```
+/god
+/god OlliesWorldYT
+```
+
+---
+
+### /speed
+Sets the walk or fly speed for yourself or another player.
+
+| | |
+|---|---|
+| **Usage** | `/speed <1-10> [walk\|fly] [player]` |
+| **Permission** | `Axentra.speed` |
+| **Permission (others)** | `Axentra.speed.others` |
+
+**Examples:**
+```
+/speed 5
+/speed 10 fly
+/speed 3 walk OlliesWorldYT
+/speed reset
+/speed reset fly OlliesWorldYT
+```
+
+> **Note:** Speed 1 is the vanilla default, 10 is the maximum.
+
+---
+
+### /back
+Teleports you to your previous location.
+
+| | |
+|---|---|
+| **Usage** | `/back` |
+| **Permission** | `Axentra.back` |
+
+---
+
+### /invsee
+Opens and views another player's inventory.
+
+| | |
+|---|---|
+| **Usage** | `/invsee <player>` |
+| **Permission** | `Axentra.invsee` |
+
+**Examples:**
+```
+/invsee OlliesWorldYT
+```
+
+> **Note:** Read-only mode can be configured in `config.yml` with `invsee-read-only`.
+
+---
+
+### /enderchestsee
+Opens and views another player's ender chest.
+
+| | |
+|---|---|
+| **Usage** | `/enderchestsee <player>` |
+| **Permission** | `Axentra.enderchestsee` |
+
+**Examples:**
+```
+/enderchestsee OlliesWorldYT
+```
 
 ---
 
@@ -268,7 +347,117 @@ Sets the weather in the world.
 
 ---
 
+### /spawn
+Teleports you or another player to the world spawn.
+
+| | |
+|---|---|
+| **Usage** | `/spawn [player]` |
+| **Permission** | `Axentra.spawn` |
+| **Permission (others)** | `Axentra.spawn.others` |
+| **Permission (bypass countdown)** | `Axentra.spawn.bypass` |
+
+**Examples:**
+```
+/spawn
+/spawn OlliesWorldYT
+```
+
+> **Note:** A configurable countdown applies before teleporting. Moving during the countdown cancels it. Configure with `spawn-countdown` and `spawn-countdown-seconds` in `config.yml`.
+
+---
+
+### /setspawn
+Sets the world spawn to your current location.
+
+| | |
+|---|---|
+| **Usage** | `/setspawn` |
+| **Permission** | `Axentra.setspawn` |
+
+---
+
+## Teleportation Commands
+
+### /tpa
+Sends a teleport request to another player.
+
+| | |
+|---|---|
+| **Usage** | `/tpa <player>` |
+| **Permission** | `Axentra.tpa` |
+
+**Examples:**
+```
+/tpa OlliesWorldYT
+```
+
+> **Note:** Requests expire after 60 seconds automatically.
+
+---
+
+### /tpaccept
+Accepts an incoming teleport request.
+
+| | |
+|---|---|
+| **Usage** | `/tpaccept` |
+| **Permission** | `Axentra.tpa` |
+
+---
+
+### /tpdeny
+Denies an incoming teleport request.
+
+| | |
+|---|---|
+| **Usage** | `/tpdeny` |
+| **Permission** | `Axentra.tpa` |
+
+---
+
+### /tpacancel
+Cancels your outgoing teleport request.
+
+| | |
+|---|---|
+| **Usage** | `/tpacancel` |
+| **Permission** | `Axentra.tpa` |
+
+---
+
+### /tptoggle
+Toggles whether you can receive teleport requests.
+
+| | |
+|---|---|
+| **Usage** | `/tptoggle` |
+| **Permission** | `Axentra.tpa` |
+
+---
+
 ## Staff Commands
+
+### /vanish
+Toggles invisibility for yourself or another player.
+
+| | |
+|---|---|
+| **Usage** | `/vanish [player]` |
+| **Aliases** | `/v` |
+| **Permission** | `Axentra.vanish` |
+| **Permission (others)** | `Axentra.vanish.others` |
+| **Permission (see vanished)** | `Axentra.vanish.see` |
+
+**Examples:**
+```
+/vanish
+/vanish OlliesWorldYT
+```
+
+> **Note:** Players with `Axentra.vanish.see` will see vanished players as ghosts (spectator mode). Configure night vision, action bar, and fake join/quit messages in `config.yml`.
+
+---
 
 ### /warn
 Issues a warning to a player. Warnings are stored persistently in the database. Automatic punishments can be configured in `config.yml` to trigger at certain warning counts.
@@ -467,6 +656,32 @@ Unbans a previously banned IP address.
 ---
 
 ## Admin Commands
+
+### /gamemode
+Changes the gamemode for yourself or another player.
+
+| | |
+|---|---|
+| **Usage** | `/gamemode <mode> [player]` |
+| **Permission** | `Axentra.gamemode` |
+| **Permission (others)** | `Axentra.gamemode.others` |
+
+| Shortcut | Description |
+|---|---|
+| `/gms` | Switch to Survival |
+| `/gmc` | Switch to Creative |
+| `/gma` | Switch to Adventure |
+| `/gmsp` | Switch to Spectator |
+
+**Examples:**
+```
+/gamemode survival
+/gamemode creative OlliesWorldYT
+/gmc
+/gms OlliesWorldYT
+```
+
+---
 
 ### /axentra
 The main Axentra administration command.
